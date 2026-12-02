@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-09-25T12:54:51.419827+00:00",
+  "updated_at": "2026-12-02T13:17:07.376640+00:00",
   "pages": [
     {
       "id": "lp-001",
@@ -533,10 +533,10 @@
     {
       "id": "lp-013",
       "slug": "fx-copy-trade-lp-852",
-      "status": "approved",
+      "status": "review",
       "variant": "intermediate",
       "broker": "XM",
-      "headline": "元手10万円が「2,025万円」に化ける威力",
+      "headline": "元手10万円が「2,209万円」に化ける威力",
       "generated": true,
       "staged": false,
       "approved_file": true,
@@ -546,7 +546,7 @@
         "meta_description": "",
         "hero": {
           "cta_text": "無料で口座開設する",
-          "headline": "元手10万円が「2,025万円」に化ける威力",
+          "headline": "元手10万円が「2,209万円」に化ける威力",
           "subheadline": "「myfxbook」による完全証明"
         },
         "features": [],
@@ -556,7 +556,7 @@
           "regulated_note": "XMTradingはASIC・CySEC・IFSCの規制を受けています。",
           "risk_warning": "FX取引は元本割れのリスクがあります。投資は自己責任で行ってください。"
         },
-        "gemini_instructions": "Stripeスタイル: 背景#0a2540、アクセント#625afa（紫）、Noto Sans JP",
+        "gemini_instructions": "Stripeスタイル: 背景#0a2540、アクセント#625afa（紫）、Noto Sans JP\n- 2026-12-02 改修1: myfxbook最新値へ更新（増加=複利 +21,994.76% → 表示 +21,994% / 増加平均=単利 +1,271.53% → 表示 +1,271% / 月々 24.42% をシミュレーター基準に / 10万円→2,209万円・220倍 / 2026年8〜11月の月利を追加（+20%・+25%・-27%・+17%、既存の切り捨て表記に統一）/ 25ヶ月連続・期間 2024年11月〜2026年11月）\n- 2026-12-02 改修2: ヒーロー画像（images/myfxbook.png）を最新のmyfxbookスクショ（増加+21,994.76%・Nov 27 26まで）に差し替え、2026年棒グラフ（images/chart-2026.png）を11月までの棒グラフに差し替え",
         "results_section": {
           "show": false
         }
